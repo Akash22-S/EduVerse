@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — EduVerse AI</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="app-sidebar">
+    <div class="brand"><span class="dot"></span>EduVerse AI</div>
+    <nav class="app-nav" id="appNav"></nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user">
+        <div class="circle" id="userInitial">S</div>
+        <div class="who">
+          <b id="userName">Student</b>
+          <span id="userRole">Student · CSE</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="app-main">
+    <div class="app-topbar">
+      <div class="topbar-search">🔍 <span>Search subjects, people, files…</span></div>
+      <div class="topbar-right">
+        <button class="icon-btn" id="notifBtn">🔔<span class="dot"></span></button>
+        <button class="icon-btn">💬</button>
+        <div class="circle" id="topbarAvatar" style="width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;">S</div>
+      </div>
+    </div>
+
+    <div class="page" id="pageContent">
+      <!-- rendered by script.js -->
+    </div>
+  </main>
+</div>
+
+<nav class="mobile-nav" id="mobileNav"></nav>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" id="modalBody"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

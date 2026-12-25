@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduVerse AI — Smart Campus Operating System</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand"><span class="dot"></span>EduVerse AI</div>
+  <div class="nav-links">
+    <a href="#features">Features</a>
+    <a href="#modules">Modules</a>
+    <a href="#ai">AI</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a>
+    <a href="login.html" class="btn btn-primary btn-sm">Get started</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">AI-Powered Smart Campus OS</span>
+    <h1>One login for<br>everything your<br>campus <span class="accent">runs on.</span></h1>
+    <p class="lede">Learning, assignments, attendance, fees, hall tickets, AI tutoring, live classes, and communication — <b>one platform</b>, built for students, faculty, and administrators alike.</p>
+    <div class="hero-actions">
+      <a href="login.html" class="btn btn-primary">Get started</a>
+      <a href="#ai" class="btn btn-ghost">Watch demo →</a>
+    </div>
+    <div class="hero-trust">
+      <div><span class="num mono">100+</span><span class="lbl">Features</span></div>
+      <div><span class="num mono">20+</span><span class="lbl">Modules</span></div>
+      <div><span class="num mono">10+</span><span class="lbl">User roles</span></div>
+      <div><span class="num mono">AI</span><span class="lbl">Native throughout</span></div>
+    </div>
+  </div>
+
+  <div class="hero-mock">
+    <div class="float-chip chip-1">📎 Attendance synced</div>
+    <div class="float-chip chip-2">✅ Assignment submitted</div>
+    <div class="mock-panel">
+      <div class="mock-top">
+        <div class="mock-avatar">
+          <div class="circle"></div>
+          <div class="lines"><span></span><span></span></div>
+        </div>
+        <div class="badge badge-success">● Live</div>
+      </div>
+      <div class="mock-grid">
+        <div class="mock-stat"><div class="mv">92%</div><div class="ml">Attendance</div></div>
+        <div class="mock-stat"><div class="mv">8.6</div><div class="ml">CGPA</div></div>
+        <div class="mock-stat"><div class="mv">3</div><div class="ml">Assignments due</div></div>
+        <div class="mock-stat"><div class="mv">₹0</div><div class="ml">Fees pending</div></div>
+      </div>
+      <div class="mock-ai"><span class="pulse"></span> AI Tutor: "Attendance in DBMS is at 74% — one more absence drops you below 75%."</div>
+    </div>
+  </div>
+</header>
+
+<section class="features" id="features">
+  <div class="section-head">
+    <span class="eyebrow">Everything, connected</span>
+    <h2>Built for every corner of campus life</h2>
+    <p>Eight core systems, one consistent interface — no more juggling five different logins.</p>
+  </div>
+  <div class="feature-grid">
+    <div class="feature-card"><div class="fi">🤖</div><h3>AI Tutor</h3><p>Answers grounded only in your institution's own uploaded notes and PDFs.</p></div>
+    <div class="feature-card"><div class="fi">📚</div><h3>LMS</h3><p>Subjects, notes, videos, and discussion in one organized workspace.</p></div>
+    <div class="feature-card"><div class="fi">📝</div><h3>Assignments</h3><p>Create, submit, and grade work with deadlines and instant feedback.</p></div>
+    <div class="feature-card"><div class="fi">🎥</div><h3>Online Classes</h3><p>Live video, whiteboard, screen share, and automatic attendance capture.</p></div>
+    <div class="feature-card"><div class="fi">💳</div><h3>Fee Portal</h3><p>Pay online, track history, and download receipts in a few taps.</p></div>
+    <div class="feature-card"><div class="fi">📊</div><h3>Analytics</h3><p>Attendance, performance, and revenue trends for every department.</p></div>
+    <div class="feature-card"><div class="fi">🎫</div><h3>Hall Ticket</h3><p>Printable, QR-verified exam tickets generated automatically.</p></div>
+    <div class="feature-card"><div class="fi">💬</div><h3>Communication</h3><p>Direct messaging with faculty, classmates, and groups — files included.</p></div>
+  </div>
+</section>
+
+<section id="modules">
+  <div class="section-head">
+    <span class="eyebrow">One interface, three roles</span>
+    <h2>The dashboard adapts to who's logged in</h2>
+    <p>Same platform, same login page — the moment you sign in, the interface reshapes around your role.</p>
+  </div>
+  <div class="showcase">
+    <div class="showcase-tabs">
+      <button class="showcase-tab active" data-tab="student">Student Dashboard</button>
+      <button class="showcase-tab" data-tab="faculty">Faculty Dashboard</button>
+      <button class="showcase-tab" data-tab="admin">Admin Dashboard</button>
+    </div>
+    <div class="showcase-frame">
+      <div class="frame-inner" id="showcaseFrame" style="padding:32px; background:var(--bg);">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="section-head">
+    <span class="eyebrow">Grounded, not guessing</span>
+    <h2>An AI tutor that only knows what your college taught it</h2>
+    <p>Every answer is sourced from institution-approved material — no hallucinated syllabus content.</p>
+  </div>
+  <div class="ai-showcase">
+    <div class="ai-window">
+      <div class="ai-side">
+        <h4>Recent chats</h4>
+        <div class="item active">Binary Search Trees</div>
+        <div class="item">DBMS Normalization</div>
+        <div class="item">OS Scheduling</div>
+        <h4>Uploaded PDFs</h4>
+        <div class="item">DS Unit-2.pdf</div>
+        <div class="item">DBMS Unit-4.pdf</div>
+      </div>
+      <div class="ai-main">
+        <div class="bubble user">Explain binary search with an example.</div>
+        <div class="bubble ai">Binary search repeatedly halves a sorted array to locate a target — checking the middle element, then discarding the half that can't contain it. For an array of 1,000 items, this needs at most 10 comparisons instead of 1,000.
+          <span class="src">Source: DS Unit-2.pdf, page 14</span>
+        </div>
+        <div class="bubble user">And its time complexity?</div>
+        <div class="bubble ai">O(log n) — each step halves the search space, so the count of steps grows logarithmically with input size.
+          <span class="src">Source: DS Unit-2.pdf, page 15</span>
+        </div>
+        <div class="ai-input">Ask AI anything from your course material…</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="stats-bar">
+    <div class="stat-item"><div class="num">100+</div><div class="lbl">Features shipped</div></div>
+    <div class="stat-item"><div class="num">20+</div><div class="lbl">Modules</div></div>
+    <div class="stat-item"><div class="num">10+</div><div class="lbl">User roles</div></div>
+    <div class="stat-item"><div class="num">AI</div><div class="lbl">Powered end-to-end</div></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="cta-band">
+    <h2>Ready to see your campus, unified?</h2>
+    <p>Log in once. Everything else is already there.</p>
+    <div class="hero-actions">
+      <a href="login.html" class="btn btn-blue">Get started free</a>
+      <a href="#contact" class="btn btn-ghost" style="color:#fff; border-color:rgba(255,255,255,.25);">Contact sales</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="footer-top">
+    <div>
+      <div class="brand"><span class="dot"></span>EduVerse AI</div>
+      <p style="color:var(--text-muted); font-size:.85rem; margin-top:10px; max-width:260px;">The AI-powered smart campus operating system for modern colleges and universities.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col"><h5>Product</h5><a href="#features">Features</a><a href="#modules">Modules</a><a href="#ai">AI</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="#about">About</a><a href="#contact">Contact</a><a href="#">Careers</a></div>
+      <div class="footer-col"><h5>Legal</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">GitHub</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EduVerse AI. Built for campuses that move fast.</span>
+    <div class="social-links">
+      <a href="#">GitHub</a><a href="#">Twitter</a><a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Landing page showcase tabs
+  const tabs = document.querySelectorAll('.showcase-tab');
+  const frame = document.getElementById('showcaseFrame');
+  const showcaseContent = {
+    student: `
+      <div class="stat-cards" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;">
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--blue-light);color:var(--blue);">📈</div></div><div class="val">92%</div><div class="lbl">Attendance</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--warning-bg);color:#b45309;">📝</div></div><div class="val">3</div><div class="lbl">Assignments pending</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--success-bg);color:#15803d;">💳</div></div><div class="val">Paid</div><div class="lbl">Fees status</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--blue-light);color:var(--blue);">🎓</div></div><div class="val">8.6</div><div class="lbl">CGPA</div></div>
+      </div>
+      <div class="card panel"><div class="panel-head"><h3>Today's classes</h3></div>
+        <div class="list-row"><div class="li-left"><div class="ic-box" style="background:var(--blue-light);color:var(--blue);">📖</div><div><div class="li-title">DBMS — Unit 4</div><div class="li-sub">10:00 AM · Room 204</div></div></div><span class="badge badge-blue">Upcoming</span></div>
+        <div class="list-row"><div class="li-left"><div class="ic-box" style="background:var(--success-bg);color:#15803d;">🧪</div><div><div class="li-title">OS Lab</div><div class="li-sub">1:00 PM · Lab 3</div></div></div><span class="badge badge-neutral">Later</span></div>
+      </div>`,
+    faculty: `
+      <div class="stat-cards" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;">
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--blue-light);color:var(--blue);">🏫</div></div><div class="val">4</div><div class="lbl">Classes today</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--warning-bg);color:#b45309;">📝</div></div><div class="val">27</div><div class="lbl">Assignments to grade</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--danger-bg);color:#b91c1c;">📋</div></div><div class="val">1</div><div class="lbl">Attendance pending</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--success-bg);color:#15803d;">📊</div></div><div class="val">86%</div><div class="lbl">Avg. class performance</div></div>
+      </div>
+      <div class="card panel"><div class="panel-head"><h3>Class Teacher — CSE 3B</h3></div>
+        <table class="data-table"><thead><tr><th>Roll</th><th>Name</th><th>Attendance</th><th>CGPA</th></tr></thead>
+        <tbody><tr><td>21</td><td>Aditi Rao</td><td>94%</td><td>9.1</td></tr><tr><td>22</td><td>Farhan Ali</td><td>71%</td><td>7.8</td></tr></tbody></table>
+      </div>`,
+    admin: `
+      <div class="stat-cards" style="grid-template-columns:repeat(4,1fr); margin-bottom:16px;">
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--blue-light);color:var(--blue);">🎓</div></div><div class="val">4,210</div><div class="lbl">Students</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--success-bg);color:#15803d;">👩‍🏫</div></div><div class="val">312</div><div class="lbl">Faculty</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--blue-light);color:var(--blue);">🏛️</div></div><div class="val">9</div><div class="lbl">Departments</div></div>
+        <div class="card stat-card"><div class="top"><div class="fi" style="background:var(--warning-bg);color:#b45309;">💰</div></div><div class="val">₹2.4Cr</div><div class="lbl">Revenue (sem)</div></div>
+      </div>
+      <div class="card panel"><div class="panel-head"><h3>Department performance</h3></div>
+        <div class="bars">
+          <div class="bar-col"><div class="bar hi" style="height:82%;"></div><span>CSE</span></div>
+          <div class="bar-col"><div class="bar" style="height:64%;"></div><span>ECE</span></div>
+          <div class="bar-col"><div class="bar" style="height:71%;"></div><span>MECH</span></div>
+          <div class="bar-col"><div class="bar" style="height:58%;"></div><span>CIVIL</span></div>
+        </div>
+      </div>`
+  };
+  frame.innerHTML = showcaseContent.student;
+  tabs.forEach(tab=>{
+    tab.addEventListener('click', ()=>{
+      tabs.forEach(t=>t.classList.remove('active'));
+      tab.classList.add('active');
+      frame.innerHTML = showcaseContent[tab.dataset.tab];
+    });
+  });
+</script>
+</body>
+</html>

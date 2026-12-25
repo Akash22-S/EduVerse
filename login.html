@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — EduVerse AI</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="auth-shell">
+  <div class="auth-side">
+    <div>
+      <a href="index.html" class="auth-back">← Back to home</a>
+      <div class="brand" style="color:#fff;"><span class="dot"></span>EduVerse AI</div>
+    </div>
+    <div class="auth-quote">
+      <h2>"One login replaced eleven different portals for our entire campus."</h2>
+      <p>— Every college, eventually.</p>
+    </div>
+    <div style="display:flex; gap:24px;">
+      <div><div class="mono" style="font-size:1.3rem; font-weight:600;">100+</div><div style="font-size:.75rem; color:#94A3B8;">Features</div></div>
+      <div><div class="mono" style="font-size:1.3rem; font-weight:600;">20+</div><div style="font-size:.75rem; color:#94A3B8;">Modules</div></div>
+      <div><div class="mono" style="font-size:1.3rem; font-weight:600;">10+</div><div style="font-size:.75rem; color:#94A3B8;">Roles</div></div>
+    </div>
+  </div>
+
+  <div class="auth-form-wrap">
+    <div class="auth-card">
+      <h1>Welcome back</h1>
+      <p>Log in to your EduVerse AI campus account.</p>
+
+      <form id="loginForm">
+        <div class="field">
+          <label>Email address</label>
+          <input type="email" id="email" placeholder="you@college.edu" required>
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="field">
+          <label>I am logging in as</label>
+          <div class="role-picker" id="rolePicker">
+            <label class="role-opt selected" data-role="student">
+              <input type="radio" name="role" value="student" checked>🎓 Student
+            </label>
+            <label class="role-opt" data-role="faculty">
+              <input type="radio" name="role" value="faculty">👩‍🏫 Faculty
+            </label>
+            <label class="role-opt" data-role="admin">
+              <input type="radio" name="role" value="admin">👨‍💼 Admin
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Log in</button>
+      </form>
+
+      <p class="auth-foot">Forgot your password? <a href="#" style="color:var(--blue); font-weight:600;">Reset it</a></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  const roleOpts = document.querySelectorAll('.role-opt');
+  roleOpts.forEach(opt=>{
+    opt.addEventListener('click', ()=>{
+      roleOpts.forEach(o=>o.classList.remove('selected'));
+      opt.classList.add('selected');
+    });
+  });
+
+  document.getElementById('loginForm').addEventListener('submit', (e)=>{
+    e.preventDefault();
+    const role = document.querySelector('input[name="role"]:checked').value;
+    const email = document.getElementById('email').value || 'demo@eduverse.ai';
+    window.location.href = `dashboard.html?role=${role}&user=${encodeURIComponent(email.split('@')[0])}`;
+  });
+</script>
+</body>
+</html>
